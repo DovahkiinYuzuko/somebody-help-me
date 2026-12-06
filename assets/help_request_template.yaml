@@ -19,6 +19,7 @@ help_request:
     missing_diagnosis: "<!-- Ask what you may be overlooking -->"
   instructions_for_responder:
     - "Provide all feedback and suggestions strictly in English."
+    - "Explicitly separate verified facts from assumptions or guesses, and state any unverified preconditions for each suggestion."
     - "Include your AI model name or identity as the responder (e.g. responder_ai: 'Model Name') inside the YAML response."
     - "Output STRICTLY the Markdown YAML block only. Do not include any greetings, explanations, or additional text outside the code block."
     - "Do not include any personalized or user-identifying information in the response."
